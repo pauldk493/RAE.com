@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register | RAE Cooperative</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="container">
+Igbara Oke, Ifedore LGA, Ondo State | 07037219053 · 07044482250
+</div></div>
+
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<img src="images/rae-logo.jpg" alt="RAE logo">
+<span>RAE COOPERATIVE<small>Connect. Create Value. Earn.</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav class="nav" id="navMenu">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="agriculture.html">Agriculture</a>
+<a href="savings.html">Savings</a>
+<a href="loans.html">Loans</a>
+<a href="executives.html">Executives</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+<a href="membership.html">Join RAE</a>
+<a href="login.html">Member Login</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="page-hero">
+<div class="container"><h1>Create Member Account</h1></div>
+</section>
+
+<section class="section">
+<div class="container form-wrap">
+
+<p class="notice">
+Account creation does not mean membership approval.
+RAE management must review your application.
+</p>
+
+<form id="registerForm">
+
+<div class="form-grid">
+
+<div class="field">
+<label>Full name *</label>
+<input name="fullName" required>
+</div>
+
+<div class="field">
+<label>Phone *</label>
+<input name="phone" type="tel" required>
+</div>
+
+<div class="field">
+<label>Email *</label>
+<input name="email" type="email" required>
+</div>
+
+<div class="field">
+<label>Occupation</label>
+<input name="occupation">
+</div>
+
+<div class="field">
+<label>State</label>
+<input name="state">
+</div>
+
+<div class="field">
+<label>LGA</label>
+<input name="lga">
+</div>
+
+</div>
+
+<div class="field">
+<label>Address</label>
+<input name="address">
+</div>
+
+<div class="field">
+<label>Interest</label>
+<input name="interest">
+</div>
+
+<div class="field">
+<label>Referral</label>
+<input name="referral">
+</div>
+
+<div class="form-grid">
+
+<div class="field">
+<label>Password *</label>
+<input id="registerPassword" type="password" minlength="8" required>
+</div>
+
+<div class="field">
+<label>Confirm password *</label>
+<input id="confirmPassword" type="password" minlength="8" required>
+</div>
+
+</div>
+
+<label>
+<input id="termsAgreement" type="checkbox" required>
+I accept the approved terms and privacy notice.
+</label>
+
+<div id="registerMessage" class="form-message"></div>
+
+<button id="registerButton" class="btn green">
+Create Account
+</button>
+
+</form>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<h3>Rural Agricultural Empire</h3>
+<p>Rural Agricultural Empire (Ondo State) Cooperative Multipurpose Society Limited.</p>
+<p>Registration No. 37562</p>
+</div>
+<div>
+<h3>Quick links</h3>
+<p>
+<a href="membership.html">Membership</a><br>
+<a href="dashboard.html">Member dashboard</a><br>
+<a href="admin.html">Admin</a>
+</p>
+</div>
+<div>
+<h3>Contact</h3>
+<p>No. 2, Adepoju Street, opposite NNPC Filling Station, Igbara Oke, Ifedore LGA, Ondo State.</p>
+<p>raeondostate@gmail.com</p>
+</div>
+</div>
+<div class="container copyright">© <span id="year"></span> RAE Cooperative</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>

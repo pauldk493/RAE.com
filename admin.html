@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Dashboard | RAE Cooperative</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="container">
+Igbara Oke, Ifedore LGA, Ondo State | 07037219053 · 07044482250
+</div></div>
+
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<img src="images/rae-logo.jpg" alt="RAE logo">
+<span>RAE COOPERATIVE<small>Connect. Create Value. Earn.</small></span>
+</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
+<nav class="nav" id="navMenu">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="agriculture.html">Agriculture</a>
+<a href="savings.html">Savings</a>
+<a href="loans.html">Loans</a>
+<a href="executives.html">Executives</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+<a href="membership.html">Join RAE</a>
+<a href="login.html">Member Login</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="page-hero">
+<div class="container"><h1>RAE Admin Dashboard</h1></div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<button id="adminRefresh" class="btn green">Refresh</button>
+<button id="adminLogout" class="btn">Log Out</button>
+
+<div id="adminMessage" class="form-message"></div>
+
+<h2>Applications</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="applicationsTable"></tbody>
+</table>
+</div>
+
+<h2>Members</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Member No.</th>
+<th>Email</th>
+<th>Status</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody id="membersTable"></tbody>
+</table>
+</div>
+
+<h2>Messages</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Subject</th>
+<th>Message</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody id="messagesTable"></tbody>
+</table>
+</div>
+
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<h3>Rural Agricultural Empire</h3>
+<p>Rural Agricultural Empire (Ondo State) Cooperative Multipurpose Society Limited.</p>
+<p>Registration No. 37562</p>
+</div>
+<div>
+<h3>Quick links</h3>
+<p>
+<a href="membership.html">Membership</a><br>
+<a href="dashboard.html">Member dashboard</a><br>
+<a href="admin.html">Admin</a>
+</p>
+</div>
+<div>
+<h3>Contact</h3>
+<p>No. 2, Adepoju Street, opposite NNPC Filling Station, Igbara Oke, Ifedore LGA, Ondo State.</p>
+<p>raeondostate@gmail.com</p>
+</div>
+</div>
+<div class="container copyright">© <span id="year"></span> RAE Cooperative</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
